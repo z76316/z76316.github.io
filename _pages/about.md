@@ -34,6 +34,10 @@ Email: cychang at tamu dot edu
 
 ### News
 
+- Dec. 2026: Our third LLAL blog is out: [Starved by Attention: Why LLAL Works, and the Magic of a 16/128-Token SWA](https://alltoall.notion.site/starved-by-attention-why-llal-works-and-the-magic-of-swa).
+
+- Sep. 2026: Our follow-up blog on LLAL is out: [How did LLAL change the model? — Similar to Engram, but not the same](https://alltoall.notion.site/how-did-llal-change-the-model).
+
 - Sep. 2026: Our technical report sharing an open and reproducible post-training recipe on GLM-4.5-Air-Base is out: [Rufus-Air: An Open LLM Post-Training Recipe](https://arxiv.org/abs/2609.29421), where we reveal our stage-wise training designs and performance gains.
 
 - Sep. 2026: One paper accepted by NeurIPS 2026: [Stepwise Penalization for Length-Efficient Chain-of-Thought Reasoning](https://arxiv.org/abs/2603.00296)
